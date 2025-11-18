@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Ejercicio 2</h1>
+
+    <form action="/ejercicio2" method="POST">
+
+        <label>Nombre 1:</label>
+        <input type="text" name="nombre1" required><br><br>
+
+        <label>Nombre 2:</label>
+        <input type="text" name="nombre2" required><br><br>
+
+        <label>Nombre 3:</label>
+        <input type="text" name="nombre3" required><br><br>
+
+        <button type="submit" class="boton">Enviar</button>
+
+    </form>
+
+    {% if mensaje %}
+        <h2>Resultado:</h2>
+        <p>{{ mensaje }}</p>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
